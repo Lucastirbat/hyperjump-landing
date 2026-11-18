@@ -21,7 +21,7 @@ export const STEPS_RAIL = [
 ];
 const FACTS = [
   { icon: "team", head: "solo or up to 3", body: "apply online as a solo founder or as a team of maximum 3 founders." },
-  { icon: "idea", head: "idea optional", body: "you can apply with or without an idea. we have accepted teams that applied without an idea in the past." },
+  { icon: "idea", head: "bring an idea", body: "you apply with a startup idea and a pitch deck, solo or as a team. it can be just an idea." },
   { icon: "pivot", head: "expect to pivot", body: "we know you will pivot your idea multiple times during the program." },
 ] as const;
 const SKILLS = [

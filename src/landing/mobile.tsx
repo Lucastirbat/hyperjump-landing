@@ -293,7 +293,7 @@ function MWhoFor() {
       <Panel>
         <Tag label="it’s for you if…" />
         <Title>you’re under 26, technical, and you’ve been building things for longer than you’ve been allowed to vote.</Title>
-        <p className="mt-4 text-[17px] leading-6" style={{ color: INK80 }}>you can apply with or without an idea.</p>
+        <p className="mt-4 text-[17px] leading-6" style={{ color: INK80 }}>you apply with a startup idea, solo or as a team.</p>
         <Sub className="mt-9">you probably have one or more of these:</Sub>
       </Panel>
       <div ref={row.ref} className={cn(rowCls, "mt-2")}>

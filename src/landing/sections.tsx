@@ -222,7 +222,7 @@ function WhoFor() {
       <Panel h={413} />
       <TagStrip x={296} y={36} w={1068} label="it’s for you if…" dark solid />
       <Title x={296} w={700}>you’re under 26, technical, and you’ve been building things for longer than you’ve been allowed to vote.</Title>
-      <Box x={296} y={282} as="p" className="text-[20px] leading-7" style={{ color: INK80 }}>you can apply with or without an idea.</Box>
+      <Box x={296} y={282} as="p" className="text-[20px] leading-7" style={{ color: INK80 }}>you apply with a startup idea, solo or as a team.</Box>
       <Subhead y={350}>you probably have one or more of these:</Subhead>
 
       {HAVE.map((c, i) => {
@@ -470,7 +470,7 @@ function PastJumpers({ h, startups, pending, count }: { h: number; startups: Sta
 // ── 06 faq ──────────────────────────────────────────────────────────────────
 export const FAQS = [
   ["i don’t have an olympiad medal. should i still apply?", "yes. the medal is a signal, not a requirement. if you’ve built something serious, show us."],
-  ["i don’t have a company yet. is that a problem?", "no. you need a team (or just you) and something you’re obsessed with building. you’ll incorporate during the prep phase."],
+  ["i don’t have a company yet. is that a problem?", "no. you need a team (or just you) and a startup idea you’re obsessed with building. you’ll incorporate during the prep phase."],
   ["is there a limit per city or country?", "no. there’s no quota for any city or country. we pick the strongest builders, wherever they’re from."],
   ["what’s a SAFE?", "a simple agreement for future equity. we give you money now, and it turns into shares when you raise your next round. our $75K for 5% works out to a $1.5M post-money valuation cap."],
   ["what does the pit crew actually do?", "whatever your company needs most: product, engineering, fundraising, hiring, legal setup, intros. they work with you through the program and after it."],
