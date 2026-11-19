@@ -158,7 +158,8 @@ export function Middle({ shipUrl, shipTone }: { shipUrl: string; shipTone?: numb
   return (
     <TopsCtx.Provider value={tops}>
       <Row height={middleH} backdrop={rules.map((y) => <div key={y} className="absolute inset-x-0 h-px" style={{ top: y, background: LINE }} />)}>
-        <Box x={40} y={0} w={180} h={middleH} className="border-x" style={line}>
+        {/* above the full-width section layers, which would otherwise catch the index's clicks */}
+        <Box x={40} y={0} w={180} h={middleH} className="z-10 border-x" style={line}>
           <SideNav />
         </Box>
         <Box x={260} y={0} w={1140} h={middleH} className="pointer-events-none border-x" style={line} />
