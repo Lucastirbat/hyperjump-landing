@@ -29,6 +29,8 @@ export default defineConfig({
   build: {
     outDir: "dist",
     emptyOutDir: true,
+    // hyperjump.dev serves this site at / next to the platform app, whose bundles live in /assets.
+    assetsDir: "landing/assets",
     rollupOptions: {
       input: Object.fromEntries([["main", "index"], ...PAGES.map((p) => [p, p])].map(([k, f]) => [k, fileURLToPath(new URL(`./${f}.html`, import.meta.url))])),
     },

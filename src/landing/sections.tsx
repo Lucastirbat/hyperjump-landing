@@ -107,7 +107,7 @@ function ArtSquare({ x, y, size, name, w, h }: { x: number; y: number; size: num
   );
 }
 
-function Button({ x, y, w, h = 45, dark = false, children, to = "/sign-in", href }: { x: number; y: number; w: number; h?: number; dark?: boolean; children: ReactNode; to?: string; href?: string }) {
+function Button({ x, y, w, h = 45, dark = false, children, to = "/application", href }: { x: number; y: number; w: number; h?: number; dark?: boolean; children: ReactNode; to?: string; href?: string }) {
   const cls = cn("absolute flex items-center justify-center text-[13px] leading-[21px] font-medium opacity-90 transition-opacity hover:opacity-100", dark ? "text-[#f5f3f0]" : "text-[#1f1f1f]/80");
   const style: CSSProperties = { left: x, top: y, width: w, height: h, background: dark ? "#262626" : MIST, clipPath: chamfer(16) };
   return href ? <a href={href} className={cls} style={style}>{children}</a> : <JumpLink to={to} className={cls} style={style}>{children}</JumpLink>;
@@ -589,7 +589,7 @@ export function Footer({ shipUrl, shipTone }: { shipUrl: string; shipTone?: numb
         <span className="text-[#f5f3f0]">Reach escape velocity. </span><span className="text-[#bbbbb5]">apply today.</span>
       </Box>
       <Box x={296} y={355} w={478} as="p" className="text-[15px] leading-6">$75K investment, a pit crew that works with you, two weeks in cee and a month in San Francisco. flights and housing included.</Box>
-      <JumpLink to="/sign-in" className="absolute left-[296px] top-[525px] flex h-[53px] w-[478px] items-center justify-center text-[15px] leading-[21px] font-semibold text-[#1f1f1f] opacity-90 transition-opacity hover:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
+      <JumpLink to="/application" className="absolute left-[296px] top-[525px] flex h-[53px] w-[478px] items-center justify-center text-[15px] leading-[21px] font-semibold text-[#1f1f1f] opacity-90 transition-opacity hover:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
 
       {/* ring vortex over the dot screen */}
       <Box x={850} y={80} w={550} h={185} className="overflow-hidden border-l" style={line}>

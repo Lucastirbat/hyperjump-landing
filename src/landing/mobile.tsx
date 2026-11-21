@@ -155,7 +155,7 @@ function MHeader() {
         <a href="#top" aria-label="HyperJump home" onClick={() => setOpen(false)} className="ml-3 flex w-[124px] items-center px-3" style={{ background: IGNITION }}>
           <img src="/landing/el/wordmark.svg" alt="" width={100} height={10} className="block" />
         </a>
-        <JumpLink to="/sign-in" className="ml-auto flex w-24 items-center justify-center text-[18px] leading-[21px] font-black text-white" style={{ background: IGNITION, ...ORBITRON }}>apply</JumpLink>
+        <JumpLink to="/application" className="ml-auto flex w-24 items-center justify-center text-[18px] leading-[21px] font-black text-white" style={{ background: IGNITION, ...ORBITRON }}>apply</JumpLink>
         <button type="button" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => { if (!open) track("mobile_menu_opened"); setOpen((o) => !o); }} className="flex w-14 items-center justify-center">
           <svg viewBox="0 0 22 12" width={22} height={12} aria-hidden>
             <path d={open ? "M3 0l16 12M3 12L19 0" : "M0 1H22M0 11H22"} stroke={DUNE} strokeWidth={1.5} className="transition-all" />
@@ -171,7 +171,7 @@ function MHeader() {
                 <span className={cn(display, "text-[24px] leading-[30px] tracking-[-0.03em] text-[#f5f3f0]")}>{label}</span>
               </a>
             ))}
-            <JumpLink to="/sign-in" onClick={() => setOpen(false)} className="mt-8 flex h-[53px] w-full items-center justify-center text-[16px] font-bold text-[#1f1f1f]" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
+            <JumpLink to="/application" onClick={() => setOpen(false)} className="mt-8 flex h-[53px] w-full items-center justify-center text-[16px] font-bold text-[#1f1f1f]" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
           </div>
         </nav>
       )}
@@ -196,7 +196,7 @@ function MHero({ ship, progress, launched, tipEls, reducedMotion }: { ship: Ship
         <Tag label="jump 02, applications open" onDark />
         <h1 className={cn(display, "mt-6 text-[46px] leading-[48px] tracking-[-0.03em] text-white")}>{HERO_TITLE[0]} {HERO_TITLE[1]}</h1>
         <p className="mt-5 text-[15px] leading-6">{HERO_SUB.join(" ")}</p>
-        <JumpLink to="/sign-in" className="mt-7 flex h-[53px] w-full items-center justify-center text-[16px] leading-[21px] font-bold text-[#1f1f1f] opacity-90 active:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
+        <JumpLink to="/application" className="mt-7 flex h-[53px] w-full items-center justify-center text-[16px] leading-[21px] font-bold text-[#1f1f1f] opacity-90 active:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
       </div>
       <div ref={stage} className="relative mt-9 h-[300px] border-t" style={{ borderColor: LINE, background: "#1e1d2a" }}>
         <Suspense fallback={null}>
@@ -565,7 +565,7 @@ function MFooter({ shipUrl, shipTone }: { shipUrl: string; shipTone?: number }) 
         <Tag label="jump 02 is open" onDark />
         <h2 className={cn(display, "mt-6 text-[38px] leading-[44px] tracking-[-0.03em]")}><span className="text-[#f5f3f0]">Reach escape velocity. </span><span className="text-[#bbbbb5]">apply today.</span></h2>
         <p className="mt-5 text-[15px] leading-6">$75K investment, a pit crew that works with you, two weeks in cee and a month in San Francisco. flights and housing included.</p>
-        <JumpLink to="/sign-in" className="mt-7 flex h-[53px] w-full items-center justify-center text-[15px] leading-[21px] font-semibold text-[#1f1f1f] opacity-90 active:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
+        <JumpLink to="/application" className="mt-7 flex h-[53px] w-full items-center justify-center text-[15px] leading-[21px] font-semibold text-[#1f1f1f] opacity-90 active:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>apply to jump 02</JumpLink>
       </div>
       <div className="relative mt-10 h-[170px] overflow-hidden border-y" style={{ borderColor: LINE }}>
         <div className="absolute inset-0 opacity-25" style={{ backgroundImage: PATTERN.dots(MIST) }} />

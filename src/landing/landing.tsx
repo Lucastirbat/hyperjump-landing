@@ -198,7 +198,7 @@ function Header() {
         {nav.map((n) => (
           <a key={n.label} href={n.href} className={cn("absolute top-5 text-[13px] leading-[21px] transition-colors hover:text-[#f5f3f0]", n.active ? "text-[#f5f3f0]" : "text-[#bbbbb5]")} style={{ left: n.x }}>{n.label}</a>
         ))}
-        <JumpLink to="/sign-in" className="absolute left-[1243px] top-0 flex h-[59px] w-[157px] items-center justify-center text-[22px] leading-[21px] font-black text-white opacity-90 transition-opacity hover:opacity-100" style={{ background: IGNITION, ...ORBITRON }}>
+        <JumpLink to="/application" className="absolute left-[1243px] top-0 flex h-[59px] w-[157px] items-center justify-center text-[22px] leading-[21px] font-black text-white opacity-90 transition-opacity hover:opacity-100" style={{ background: IGNITION, ...ORBITRON }}>
           apply
         </JumpLink>
       </div>
@@ -224,7 +224,7 @@ function Hero() {
       <Box x={296} y={541} w={478} as="p" className="pointer-events-auto text-[15px] leading-6">
         {HERO_SUB[0]}<br />{HERO_SUB[1]}
       </Box>
-      <JumpLink to="/sign-in" className="pointer-events-auto absolute left-[296px] top-[649px] flex h-[53px] w-[222px] items-center justify-center text-[16px] leading-[21px] font-bold text-[#1f1f1f] opacity-90 transition-opacity hover:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>
+      <JumpLink to="/application" className="pointer-events-auto absolute left-[296px] top-[649px] flex h-[53px] w-[222px] items-center justify-center text-[16px] leading-[21px] font-bold text-[#1f1f1f] opacity-90 transition-opacity hover:opacity-100" style={{ background: MIST, clipPath: chamfer(16), ...ORBITRON }}>
         apply to jump 02
       </JumpLink>
     </Row>

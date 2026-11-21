@@ -71,7 +71,8 @@ function onLinkClick(e: MouseEvent) {
   if (href === "#" || href === "") return track("placeholder_link_clicked", base);
   if (href.startsWith("#")) return track("in_page_link_clicked", { ...base, target: href.slice(1) });
   const url = new URL(a.href, location.href);
-  if (url.origin === new URL(APP_URL).origin) return track("application_cta_clicked", { ...base, path: url.pathname });
+  // The landing and the platform share an origin (hyperjump.dev), so only the apply path counts as the CTA.
+  if (url.origin === new URL(APP_URL).origin && url.pathname === "/application") return track("application_cta_clicked", { ...base, path: url.pathname });
   if (url.origin !== location.origin) track("external_link_clicked", { ...base, url: url.href, domain: url.hostname.replace(/^www\./, "") });
 }
 

@@ -146,7 +146,7 @@ function Applications({ compact }: { compact?: boolean }) {
       </p>
       <div className="flex-1" />
       <div className="flex flex-wrap gap-2">
-        <DarkButton to="/sign-in">apply now</DarkButton>
+        <DarkButton to="/application">apply now</DarkButton>
         <DarkButton href={APPLICATION_GUIDE_HREF}>guide to a great application</DarkButton>
       </div>
     </>

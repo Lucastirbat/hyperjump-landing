@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type AnchorHTMLAttributes, type MouseEvent, type ReactNode, type RefObject } from "react";
-import { APP_URL, SIGN_IN_URL } from "@/lib/config";
+import { APP_URL } from "@/lib/config";
 
 /*
- * First-person hyperspace jump from the landing page into the platform's sign-in page.
+ * First-person hyperspace jump from the landing page into the platform (the application form).
  *
  * `jump(url)` plays the sequence: the page you leave rushes past (grows, blurs, fades) as stars stretch
  * into streaks and a soft purple bloom opens at the vanishing point. At peak speed the browser goes to
@@ -16,8 +16,12 @@ export const useHyperjump = () => useContext(JumpCtx);
 
 const prefersReduced = () => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** Platform URL for a path on the platform ("/sign-in" gets the jump flag). */
-export const platformUrl = (to: string) => (to === "/sign-in" ? SIGN_IN_URL : new URL(to, `${APP_URL}/`).href);
+/** Platform URL for a path on the platform, with the jump flag so the platform plays the arrival. */
+export const platformUrl = (to: string) => {
+  const url = new URL(to, `${APP_URL}/`);
+  url.searchParams.set("jump", "1");
+  return url.href;
+};
 
 export function HyperspaceProvider({ children }: { children: ReactNode }) {
   const [run, setRun] = useState<{ id: number; url: string } | null>(null);
