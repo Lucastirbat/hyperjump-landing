@@ -26,7 +26,7 @@ export type PastJumper = {
   founders: JumperFounder[];
 };
 
-async function fetchPastJumpers(): Promise<PastJumper[]> {
+export async function fetchPastJumpers(): Promise<PastJumper[]> {
   const res = await fetch(`${API_URL}/api/public/past-jumpers`);
   if (!res.ok) throw new Error(`past jumpers: ${res.status}`);
   const jumpers: PastJumper[] = await res.json();

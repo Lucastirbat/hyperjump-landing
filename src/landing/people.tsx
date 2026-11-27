@@ -29,7 +29,7 @@ export type Mentor = {
  */
 export const CREW_COHORT = "hj02-2027";
 
-async function fetchMentors(): Promise<Mentor[]> {
+export async function fetchMentors(): Promise<Mentor[]> {
   const res = await fetch(`${API_URL}/api/public/mentors?cohort=${encodeURIComponent(CREW_COHORT)}`);
   if (!res.ok) throw new Error(`mentors: ${res.status}`);
   const mentors: Mentor[] = await res.json();

@@ -127,7 +127,6 @@ export function LandingPage() {
   useEffect(() => watchSections(), [mobile]);
 
   useEffect(() => {
-    document.title = "hyperjump";
     const onScroll = () => { progress.current = Math.min(1, window.scrollY / HERO_H); };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });

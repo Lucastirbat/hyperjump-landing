@@ -1,0 +1,4 @@
+# The site lives at hyperjump.dev (the hyperjump-backend Worker proxies it, and drops this header).
+# Keep the pages.dev copies out of search results.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
