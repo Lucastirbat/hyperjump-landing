@@ -7,6 +7,7 @@ import { LandingPage } from "@/landing/landing";
 import { CREW_COHORT, fetchMentors } from "@/landing/people";
 import guide from "../docs/incorporation-guide.md?raw";
 import policy from "../docs/privacy-policy.md?raw";
+import terms from "../docs/terms-of-use.md?raw";
 
 /*
  * Build-time HTML for each page (scripts/prerender.mjs puts it in #root), so search engines and link
@@ -29,6 +30,7 @@ export async function renderPages(): Promise<Record<string, string>> {
       </QueryClientProvider>,
     ),
     privacy: renderToString(<DocPage title="privacy policy" markdown={policy} />),
+    terms: renderToString(<DocPage title="terms of use" markdown={terms} />),
     "incorporation-guide": renderToString(<DocPage title="incorporation guide" markdown={guide} wide />),
   };
 }

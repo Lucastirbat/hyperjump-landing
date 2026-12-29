@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { chamferAll, DUNE, IGNITION, LINE } from "@/landing/parts";
 
 /*
- * A text page (/privacy, /incorporation-guide): one Markdown file from docs/, set in the brand type on a
+ * A text page (/privacy, /terms, /incorporation-guide): one Markdown file from docs/, set in the brand type on a
  * cream card in the landing's dark frame. The Markdown files are the only thing to edit.
  * `wide` gives wide comparison tables room on desktop (on phones, tables scroll sideways).
  */
@@ -52,6 +52,7 @@ export function DocPage({ title, markdown, wide = false }: { title: string; mark
         <div className="mx-auto flex max-w-[1280px] flex-wrap gap-x-6 gap-y-1 px-5 py-6 text-[13px] leading-[21px] sm:px-10">
           <span className="text-[#f5f3f0]">© hyperjump 2026</span>
           <a href="/" className={link}>home</a>
+          <a href="/terms" className={link}>terms of use</a>
           <a href="/privacy" className={link}>privacy policy</a>
           <button type="button" onClick={openConsentSettings} className={link}>cookie settings</button>
         </div>

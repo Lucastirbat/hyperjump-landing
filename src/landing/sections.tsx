@@ -619,7 +619,7 @@ export function Footer({ shipUrl, shipTone }: { shipUrl: string; shipTone?: numb
       <div className="absolute left-[220px] top-[1132px] h-[15px] w-[500px] opacity-25" style={{ backgroundImage: PATTERN.plus(MIST) }} />
       <Box x={750} y={1128} className="flex gap-8 text-[13px] leading-[21px]">
         <span className="text-[#f5f3f0]">all rights reserved</span>
-        <a href="#" className="text-[#bbbbb5] hover:text-[#f5f3f0]">terms of use</a>
+        <a href="/terms" className="text-[#bbbbb5] hover:text-[#f5f3f0]">terms of use</a>
         <a href="/privacy" className="text-[#bbbbb5] hover:text-[#f5f3f0]">privacy policy</a>
         <button type="button" onClick={openConsentSettings} className="text-[#bbbbb5] hover:text-[#f5f3f0]">cookie settings</button>
       </Box>

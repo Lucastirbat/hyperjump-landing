@@ -7,9 +7,9 @@ import { defineConfig, type Plugin } from "vite";
 // Point it elsewhere with HJ_API=http://localhost:8787 npm run dev
 const apiTarget = process.env.HJ_API ?? "https://hyperjump.dev";
 
-// Text pages are their own HTML files (privacy.html, …). Cloudflare serves /privacy from privacy.html;
+// Text pages are their own HTML files (privacy.html, terms.html, …). Cloudflare serves /privacy from privacy.html;
 // this does the same in dev.
-const PAGES = ["privacy", "incorporation-guide"];
+const PAGES = ["privacy", "terms", "incorporation-guide"];
 const pageRoutes: Plugin = {
   name: "page-routes",
   configureServer(server) {

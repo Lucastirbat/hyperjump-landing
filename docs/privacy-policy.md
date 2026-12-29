@@ -2,7 +2,7 @@
 
 Last updated: [DATE OF PUBLISHING]
 
-This policy explains what personal data HyperJump collects, why, who sees it, and what you can do about it. It covers our website, the application platform at hyperjump.dev, the emails we send, and the scouting tour.
+This policy explains what personal data HyperJump collects, why, who sees it, and what you can do about it. It covers our website, the application platform at hyperjump.dev, the founder test, the emails we send, and the scouting tour.
 
 <!-- Anything in [SQUARE BRACKETS] still needs to be filled in or confirmed before this policy is published. -->
 
@@ -11,6 +11,7 @@ This policy explains what personal data HyperJump collects, why, who sees it, an
 - **On our website, analytics only run if you say yes.** Until you accept in the cookie banner, nothing is tracked and no cookies are set.
 - **When you apply, we use your application to decide whether to invest.** Our team, our pit crew and invited reviewers read it.
 - **We never sell your data**, and we never show partners your email address, phone number or age.
+- **The founder test is optional.** Your result sits behind a private link, and it never decides your application.
 - **If you're accepted, some of your profile becomes public**, such as your name, photo and startup on our past jumpers page.
 - **You can ask us to see, correct or delete your data** at any time: [PRIVACY EMAIL].
 
@@ -55,7 +56,7 @@ For each founder on the application we collect:
 
 - name, email address, phone number, age and country;
 - education, work history, awards, and links to your social profiles and GitHub;
-- your answers to our questions: something impressive you've built, your plan if accepted, something you did without being told to;
+- your answers to our questions: something impressive you've built, your plan if accepted, something you did without being told to, what you'd build with no limits, how you'd spend your first three days on an idea, and something you'd improve;
 - a photo, if you add one.
 
 About the team and the company we collect the company or project name, team size, how the team met, and your pitch deck (PDF).
@@ -68,6 +69,30 @@ When you submit, we automatically tag your application with skills (for example 
 - our legitimate interest in finding and selecting founders to invest in (Article 6(1)(f) GDPR).
 
 You must be 18 or older to apply. We don't knowingly collect applications from anyone younger, and if we find one, we delete it.
+
+### When you take the founder test
+
+Anyone can take the founder test at hyperjump.dev/quiz, with or without an account. We collect:
+
+- **your answers:** for each set of statements, the one most like you and the one least like you, and the option you pick in each scenario;
+- **how long the test took**, so we can flag results rushed in under a minute;
+- **your result**, worked out from your answers: a score for each of nine traits (such as curiosity, drive and risk appetite) and your founder profile (such as "builder" or "visionary");
+- **your first name and email address**, if you give them to unlock your full report. We email you the link to it;
+- **whether you said yes to news from us**, and when. That box is unticked until you tick it.
+
+Your result is saved behind a private link. Anyone with that link can open it, so share it only with people you trust.
+
+**If you're signed in,** your result is linked to your account and to your latest application, and we use the first name on your account.
+
+**Co-founders:** if you invite a co-founder, or take the test from your application, your results go on one team. Everyone on the team sees each member's first name, profile and trait scores, side by side. When the first founder on an application takes the test from it, we email the other founders listed on the application, once each, inviting them to take it too.
+
+**Who else sees it:** our team can see each applying founder's result while reviewing their application, as background only. Reviewers and partners don't see it. Your profile is worked out automatically, but it doesn't decide anything: it never accepts or rejects an application.
+
+**Why we're allowed to:**
+
+- to give you the test, your report and the team comparison you asked for (Article 6(1)(b) GDPR);
+- our legitimate interest in getting to know the founders who apply, and in inviting co-founders you listed on your application (Article 6(1)(f) GDPR);
+- your consent, for news and reminders (Article 6(1)(a) GDPR).
 
 ### While we review your application
 
@@ -97,7 +122,7 @@ Partners never see your email address, phone number or age.
 - messages in the Slack channel we share with your startup;
 - emails you send to our team's inbox.
 
-We use **Claude**, an AI model by Anthropic, to summarise them into short internal updates and to write a one-line description of your startup. Our team reviews these summaries. They're internal, except the one-line description, which we may show on our website.
+We use an AI tool to summarise them into short internal updates and to write a one-line description of your startup. Our team reviews these summaries. They're internal, except the one-line description, which we may show on our website.
 
 **Why we're allowed to:**
 
@@ -117,7 +142,9 @@ You can withdraw at any time from your application page, and we stop showing you
 We send emails through **Resend**, an email delivery service:
 
 - about your account and your application;
-- announcements to applicants of a cohort.
+- announcements to applicants of a cohort;
+- about the founder test: the link to your report, and an invite to take it if a co-founder on your application listed you;
+- if you said yes to news when taking the founder test: one reminder a few days later (unless you've already applied), and occasional hyperjump news.
 
 To know whether our emails arrive, we record whether each one was delivered, bounced or marked as spam. We also record whether it was opened, and which links in it were clicked.
 
@@ -126,9 +153,10 @@ To know whether our emails arrive, we record whether each one was delivered, bou
 **Why we're allowed to:**
 
 - to manage your account and application (Article 6(1)(b) GDPR);
-- our legitimate interest in informing applicants about HyperJump (Article 6(1)(f) GDPR).
+- our legitimate interest in informing applicants about HyperJump (Article 6(1)(f) GDPR);
+- your consent, for founder test news and reminders (Article 6(1)(a) GDPR).
 
-You can stop announcement emails at any time by writing to [PRIVACY EMAIL].
+Founder test news has an unsubscribe link in every email. You can stop announcement emails at any time by writing to [PRIVACY EMAIL].
 
 ### Pit crew members and reviewers
 
@@ -158,7 +186,7 @@ We don't use advertising or cross-site tracking cookies.
 
 ## 4. Who we share your data with
 
-We never sell personal data. We share it only with the people described in section 2 (reviewers, partners, and the public showcase) and with these service providers, which process it on our behalf:
+We never sell personal data. We share it only with the people described in section 2 (reviewers, partners, your co-founders on the founder test, and the public showcase) and with these service providers, which process it on our behalf:
 
 | Provider | What for | Where |
 |---|---|---|
@@ -166,7 +194,7 @@ We never sell personal data. We share it only with the people described in secti
 | Supabase | Database, sign-in and file storage (applications, decks, photos) | [CONFIRM REGION] |
 | Resend | Sending emails | USA |
 | PostHog | Website analytics and recordings | USA |
-| Anthropic | Writing startup summaries with Claude | USA |
+| AI service provider | Summarising startup updates | USA |
 | Google (Gmail) | Our team inbox, read for startup updates | [CONFIRM] |
 | Slack | Channels shared with our startups | [CONFIRM] |
 
@@ -190,6 +218,8 @@ Some of these providers are based in, or process data in, the United States. We 
 | Applications that aren't accepted | 2 years after the cohort's decision, so we can consider you again, unless you ask us to delete them sooner |
 | Accepted startups and founders | For as long as we're invested, then as long as the law requires (for example for tax and company records) |
 | Talent pool profile | Until you withdraw, or 2 years after your application |
+| Founder test results | 2 years after you take the test, or as long as the application they're linked to |
+| Founder test newsletter consent | Until you unsubscribe, then a record that you did, so we don't email you again |
 | Email delivery records | 2 years |
 | Website analytics and recordings | [PostHog retention setting] |
 | Hosting logs | A few days ([CONFIRM]) |
@@ -203,7 +233,7 @@ You can ask us to:
 - delete it;
 - restrict how we use it, or object to our use of it (including for analytics);
 - give it to you in a portable format;
-- stop using it where you gave consent, such as website analytics or the talent pool. This doesn't affect what we did before.
+- stop using it where you gave consent, such as website analytics, the talent pool or founder test news. This doesn't affect what we did before.
 
 Write to [PRIVACY EMAIL]. We reply within one month.
 
@@ -216,7 +246,7 @@ You can also complain to your data protection authority. In the EU, that's the a
 - The keys we use to connect to other services are stored encrypted.
 - All traffic is encrypted in transit.
 
-Photos are stored so they can be shown on our pages: anyone with a photo's exact link can open it.
+Photos are stored so they can be shown on our pages: anyone with a photo's exact link can open it. The same goes for founder test reports: anyone with a report's private link can open it.
 
 ## 9. Changes
 
