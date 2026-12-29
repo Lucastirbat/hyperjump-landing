@@ -1,10 +1,8 @@
 # Privacy policy
 
-Last updated: [DATE OF PUBLISHING]
+Last updated: 1 January 2027
 
 This policy explains what personal data HyperJump collects, why, who sees it, and what you can do about it. It covers our website, the application platform at hyperjump.dev, the founder test, the emails we send, and the scouting tour.
-
-<!-- Anything in [SQUARE BRACKETS] still needs to be filled in or confirmed before this policy is published. -->
 
 ## The short version
 
@@ -13,15 +11,15 @@ This policy explains what personal data HyperJump collects, why, who sees it, an
 - **We never sell your data**, and we never show partners your email address, phone number or age.
 - **The founder test is optional.** Your result sits behind a private link, and it never decides your application.
 - **If you're accepted, some of your profile becomes public**, such as your name, photo and startup on our past jumpers page.
-- **You can ask us to see, correct or delete your data** at any time: [PRIVACY EMAIL].
+- **You can ask us to see, correct or delete your data** at any time: [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc).
 
 ## 1. Who we are
 
-HyperJump is an accelerator run by [LEGAL ENTITY NAME], [REGISTERED ADDRESS] ("we", "us"). HyperJump is part of Exponential, a venture capital fund based in San Francisco.
+HyperJump is an accelerator run by CX Exponential, San Francisco, California ("we", "us"). HyperJump is part of Exponential, a venture capital fund based in San Francisco.
 
-We are the controller of your personal data. For anything about this policy or your data, write to [PRIVACY EMAIL].
+We are the controller of your personal data. For anything about this policy or your data, write to [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc).
 
-[IF THE ENTITY IS OUTSIDE THE EU: name the EU representative under Article 27 GDPR and how to reach them.]
+Our representative in the EU, under Article 27 GDPR, is Creative Motion CL SRL, in Romania. You can reach them by writing to [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc).
 
 ## 2. What we collect, and why
 
@@ -146,17 +144,15 @@ We send emails through **Resend**, an email delivery service:
 - about the founder test: the link to your report, and an invite to take it if a co-founder on your application listed you;
 - if you said yes to news when taking the founder test: one reminder a few days later (unless you've already applied), and occasional hyperjump news.
 
-To know whether our emails arrive, we record whether each one was delivered, bounced or marked as spam. We also record whether it was opened, and which links in it were clicked.
-
-[CONFIRM: whether open and click tracking is switched on, and the legal basis for it. Consider asking for consent, or turning it off.]
+To know whether our emails arrive, we record whether each one was delivered, bounced or marked as spam. We also record whether it was opened, and which links in it were clicked, so we know which emails are useful. You can object to this at any time by writing to us.
 
 **Why we're allowed to:**
 
 - to manage your account and application (Article 6(1)(b) GDPR);
-- our legitimate interest in informing applicants about HyperJump (Article 6(1)(f) GDPR);
+- our legitimate interest in informing applicants about HyperJump, and in knowing whether our emails are read (Article 6(1)(f) GDPR);
 - your consent, for founder test news and reminders (Article 6(1)(a) GDPR).
 
-Founder test news has an unsubscribe link in every email. You can stop announcement emails at any time by writing to [PRIVACY EMAIL].
+Founder test news has an unsubscribe link in every email. You can stop announcement emails at any time by writing to [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc).
 
 ### Pit crew members and reviewers
 
@@ -190,13 +186,13 @@ We never sell personal data. We share it only with the people described in secti
 
 | Provider | What for | Where |
 |---|---|---|
-| Cloudflare | Hosting the website and platform, sending emails in the background, technical logs | [CONFIRM] / USA |
-| Supabase | Database, sign-in and file storage (applications, decks, photos) | [CONFIRM REGION] |
+| Cloudflare | Hosting the website and platform, sending emails in the background, technical logs | Worldwide, USA-based company |
+| Supabase | Database, sign-in and file storage (applications, decks, photos) | USA (US East) |
 | Resend | Sending emails | USA |
 | PostHog | Website analytics and recordings | USA |
 | AI service provider | Summarising startup updates | USA |
-| Google (Gmail) | Our team inbox, read for startup updates | [CONFIRM] |
-| Slack | Channels shared with our startups | [CONFIRM] |
+| Google (Gmail) | Our team inbox, read for startup updates | USA |
+| Slack | Channels shared with our startups | USA |
 
 We may also share data:
 
@@ -207,11 +203,7 @@ We may also share data:
 
 Some of these providers are based in, or process data in, the United States. We protect these transfers with the European Commission's Standard Contractual Clauses or, where the provider is certified, the EU-US Data Privacy Framework.
 
-[CONFIRM: which mechanism applies to each provider.]
-
 ## 6. How long we keep it
-
-[PROPOSED; CONFIRM BEFORE PUBLISHING]
 
 | Data | How long |
 |---|---|
@@ -221,8 +213,9 @@ Some of these providers are based in, or process data in, the United States. We 
 | Founder test results | 2 years after you take the test, or as long as the application they're linked to |
 | Founder test newsletter consent | Until you unsubscribe, then a record that you did, so we don't email you again |
 | Email delivery records | 2 years |
-| Website analytics and recordings | [PostHog retention setting] |
-| Hosting logs | A few days ([CONFIRM]) |
+| Website analytics events | 1 year |
+| Website recordings | 30 days |
+| Hosting logs | Up to 7 days |
 
 ## 7. Your rights
 
@@ -235,7 +228,7 @@ You can ask us to:
 - give it to you in a portable format;
 - stop using it where you gave consent, such as website analytics, the talent pool or founder test news. This doesn't affect what we did before.
 
-Write to [PRIVACY EMAIL]. We reply within one month.
+Write to [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc). We reply within one month.
 
 You can also complain to your data protection authority. In the EU, that's the authority in the country where you live or work, or where you think the problem happened.
 
@@ -254,4 +247,4 @@ If we change this policy, we'll update the date at the top. For significant chan
 
 ## 10. Contact
 
-[LEGAL ENTITY NAME], [REGISTERED ADDRESS], [PRIVACY EMAIL]
+CX Exponential, San Francisco, California, [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc)

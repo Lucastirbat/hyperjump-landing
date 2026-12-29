@@ -1,10 +1,8 @@
 # Terms of use
 
-Last updated: [DATE OF PUBLISHING]
+Last updated: 1 January 2027
 
 These terms are the rules for using HyperJump: our website, the application platform at hyperjump.dev, and the founder test. By using them, you agree to these terms. If you don't agree, please don't use them.
-
-<!-- Anything in [SQUARE BRACKETS] still needs to be filled in or confirmed before these terms are published. -->
 
 ## The short version
 
@@ -16,7 +14,7 @@ These terms are the rules for using HyperJump: our website, the application plat
 
 ## 1. Who we are
 
-HyperJump is an accelerator run by [LEGAL ENTITY NAME], [REGISTERED ADDRESS] ("we", "us"). HyperJump is part of Exponential, a venture capital fund based in San Francisco. You can reach us at [CONTACT EMAIL].
+HyperJump is an accelerator run by CX Exponential, San Francisco, California ("we", "us"). HyperJump is part of Exponential, a venture capital fund based in San Francisco. You can reach us at [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc).
 
 ## 2. Who can use HyperJump
 
@@ -26,7 +24,7 @@ To create an account and apply, you must be 18 or older and able to enter into a
 
 ## 3. Your account
 
-You sign in with a one-time link sent to your email. Keep access to that email secure: anyone who can read it can sign in as you. Tell us at [CONTACT EMAIL] if you think someone else has used your account.
+You sign in with a one-time link sent to your email. Keep access to that email secure: anyone who can read it can sign in as you. Tell us at [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc) if you think someone else has used your account.
 
 ## 4. Applying
 
@@ -71,7 +69,7 @@ Please don't:
 - upload malware, or anything illegal, hateful or that infringes someone else's rights;
 - use HyperJump to send spam or unsolicited messages.
 
-Found a security problem? Tell us at [SECURITY EMAIL] instead of exploiting it. Thank you.
+Found a security problem? Tell us at [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc) instead of exploiting it. Thank you.
 
 **If you're a reviewer, mentor or partner,** applications and showcases you see are confidential. Use them only for your role with HyperJump, and don't share or copy them.
 
@@ -98,7 +96,7 @@ Nothing in these terms limits liability that can't be limited by law, such as fo
 Otherwise, as far as the law allows:
 
 - we're not liable for indirect or consequential losses, or for lost profits, revenue, data, business or opportunities;
-- our total liability to you for anything arising from your use of the website, platform or founder test is limited to [AMOUNT, e.g. €100].
+- our total liability to you for anything arising from your use of the website, platform or founder test is limited to $100 (USD).
 
 These terms don't cover any investment we make in your startup. That's governed by its own agreement.
 
@@ -112,10 +110,10 @@ We may update these terms. We'll change the date at the top, and for significant
 
 ## 14. Law and disputes
 
-These terms are governed by the laws of [JURISDICTION]. Disputes go to the courts of [COURTS], unless the law of the country where you live gives you the right to bring a case there.
+These terms are governed by the laws of the State of Delaware, USA. Disputes go to the state and federal courts located in Delaware, unless the law of the country where you live gives you the right to bring a case there.
 
 If any part of these terms can't be enforced, the rest still applies. If we don't enforce a term straight away, we can still enforce it later.
 
 ## 15. Contact
 
-[LEGAL ENTITY NAME], [REGISTERED ADDRESS], [CONTACT EMAIL]
+CX Exponential, San Francisco, California, [lstirbat@exponential.vc](mailto:lstirbat@exponential.vc)
