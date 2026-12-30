@@ -59,7 +59,6 @@ export const STATIONS: Station[] = [
   ] },
   { key: "fundraising", name: "fundraising", covers: "your deck, your first investors, your terms.", side: "left", slot: 0, part: "wing-upper", crew: [
     { name: "Radu B. Rusu", role: "Investor. CEO and co-founder, Fyusion", tags: ["investor", "3d vision"] },
-    { name: "Eric Hartz", role: "Board member. Co-founder, Nexus Circular", tags: ["board", "founder"] },
   ] },
   { key: "go-to-market", name: "go-to-market", covers: "sales, growth, pricing, your first customers.", side: "right", slot: 1, part: "nose", crew: [
     { name: "Ricky Horwitz", role: "Investor and Head of GTM", tags: ["gtm", "sales"] },
